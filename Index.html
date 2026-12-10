@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arcade & Tools Hub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Arcade & Tools</h1>
+    <input id="search" type="search" placeholder="Search games or tools..." />
+  </header>
+
+  <nav id="tabs" class="tabs"></nav>
+  <main id="grid" class="grid"></main>
+
+  <dialog id="viewer" class="viewer">
+    <div class="viewer-bar">
+      <strong id="viewer-title"></strong>
+      <button id="close-viewer" type="button">Close</button>
+    </div>
+    <div id="viewer-body" class="viewer-body"></div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
